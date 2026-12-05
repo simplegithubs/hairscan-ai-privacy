@@ -1,0 +1,1 @@
+{"cleanUrls":true,"rewrites":[{"source":"/","destination":"/privacy.html"},{"source":"/privacy","destination":"/privacy.html"},{"source":"/privacy-policy","destination":"/privacy.html"},{"source":"/delete-account","destination":"/delete-account.html"}]}
