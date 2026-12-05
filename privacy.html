@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy - HairScan AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-color: #0f172a;
+      --card-bg: rgba(30, 41, 59, 0.7);
+      --card-border: rgba(255, 255, 255, 0.1);
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      --accent-purple: #8b5cf6;
+      --accent-blue: #3b82f6;
+      --gradient-primary: linear-gradient(135deg, #8b5cf6 0%, #3b82f6 100%);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: var(--bg-color);
+      color: var(--text-main);
+      line-height: 1.6;
+      padding: 24px 16px 48px;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 32px;
+      padding: 32px 20px;
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 20px;
+      backdrop-filter: blur(12px);
+    }
+
+    .header-icon {
+      width: 56px;
+      height: 56px;
+      background: var(--gradient-primary);
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 16px;
+      box-shadow: 0 8px 20px rgba(139, 92, 246, 0.3);
+    }
+
+    .header-icon svg {
+      width: 28px;
+      height: 28px;
+      stroke: #ffffff;
+      fill: none;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+      background: linear-gradient(135deg, #ffffff 0%, #cbd5e1 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .effective-date {
+      color: var(--accent-purple);
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    .section {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 20px;
+      backdrop-filter: blur(10px);
+    }
+
+    h2 {
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: #ffffff;
+      margin-bottom: 12px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    h3 {
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: #e2e8f0;
+      margin: 16px 0 8px;
+    }
+
+    p {
+      color: var(--text-muted);
+      margin-bottom: 12px;
+      font-size: 0.95rem;
+    }
+
+    p strong {
+      color: var(--text-main);
+    }
+
+    ul {
+      list-style-type: disc;
+      padding-left: 24px;
+      margin-bottom: 12px;
+      color: var(--text-muted);
+    }
+
+    li {
+      margin-bottom: 8px;
+      font-size: 0.95rem;
+    }
+
+    li strong {
+      color: var(--text-main);
+    }
+
+    .service-card {
+      background: rgba(15, 23, 42, 0.6);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 12px;
+      padding: 16px;
+      margin: 12px 0;
+    }
+
+    .service-card h4 {
+      color: var(--accent-purple);
+      font-size: 1rem;
+      margin-bottom: 6px;
+    }
+
+    .service-card p {
+      margin-bottom: 0;
+    }
+
+    .contact-card {
+      background: linear-gradient(135deg, rgba(139, 92, 246, 0.15) 0%, rgba(59, 130, 246, 0.15) 100%);
+      border: 1px solid rgba(139, 92, 246, 0.3);
+      border-radius: 12px;
+      padding: 20px;
+      text-align: center;
+      margin-top: 16px;
+    }
+
+    .contact-card p {
+      color: var(--text-main);
+      margin-bottom: 4px;
+    }
+
+    .footer {
+      text-align: center;
+      margin-top: 32px;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 16px 12px 32px;
+      }
+      .header {
+        padding: 24px 16px;
+      }
+      .section {
+        padding: 18px 16px;
+      }
+      h1 {
+        font-size: 1.6rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="header-icon">
+        <svg viewBox="0 0 24 24">
+          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+        </svg>
+      </div>
+      <h1>Privacy Policy</h1>
+      <p class="effective-date">Effective Date: December 5, 2026</p>
+    </header>
+
+    <!-- 1. Introduction -->
+    <section class="section">
+      <h2>1. Introduction</h2>
+      <p>
+        Welcome to <strong>HairScan AI</strong>. This Privacy Policy explains how we collect,
+        use, store, and protect your personal information when you use the HairScan AI mobile
+        application ("App") or web services. By using HairScan AI, you agree to the practices described in this Privacy Policy.
+      </p>
+      <p>
+        HairScan AI is a wellness and care tool that provides appearance-based hair and scalp health
+        indicators using artificial intelligence. It is <strong>not</strong> a medical device
+        and is not intended for medical diagnosis, treatment, or prevention of any medical condition.
+      </p>
+    </section>
+
+    <!-- 2. Information We Collect -->
+    <section class="section">
+      <h2>2. Information We Collect</h2>
+
+      <h3>a. Account Information</h3>
+      <p>
+        When you create an account, we collect your name and email address through our
+        authentication provider (Supabase Authentication). This information is used to identify you
+        within the App and sync your data securely.
+      </p>
+
+      <h3>b. Hair Profile Data</h3>
+      <p>
+        During profile setup, you voluntarily provide information about your hair type
+        (straight, wavy, curly, coily), texture (fine, medium, thick), primary concerns
+        (e.g., dryness, thinning, scalp health), and hair care goals.
+      </p>
+
+      <h3>c. Photos & Images</h3>
+      <p>
+        The App captures or allows you to upload photos of your scalp. These photos are used exclusively for AI-powered visual scalp density and condition analysis.
+      </p>
+
+      <h3>d. Scan Results & Recommendations</h3>
+      <p>
+        AI-generated analysis results, health scores, hair density assessments, and personalized
+        care recommendations are stored as part of your progress history.
+      </p>
+
+      <h3>e. Device Identifiers</h3>
+      <p>
+        When you sign in or activate a free trial, the App collects your device identifier
+        (such as your <strong>Android ID</strong>) and securely transmits it over encrypted HTTPS
+        to our Supabase backend to enforce one 2-day free trial per device and prevent abuse.
+      </p>
+    </section>
+
+    <!-- 3. How We Use Your Information -->
+    <section class="section">
+      <h2>3. How We Use Your Information</h2>
+      <p>We use your information to:</p>
+      <ul>
+        <li>Perform AI-powered hair and scalp analysis using captured photos</li>
+        <li>Generate personalized care recommendations based on your hair profile</li>
+        <li>Track your hair health progress over time through scan history comparisons</li>
+        <li>Analyze product ingredient compatibility with your specific hair needs</li>
+        <li>Send scan reminders if you have enabled notifications</li>
+        <li>Verify free-trial eligibility, prevent duplicate trials per device, and protect against fraud or abuse</li>
+        <li>Improve the quality and accuracy of our AI analysis models</li>
+      </ul>
+    </section>
+
+    <!-- 4. Photo & Image Data -->
+    <section class="section">
+      <h2>4. Photo & Image Data</h2>
+      <p>Your photos are a critical component of the HairScan AI experience. Here is exactly how they are handled:</p>
+      <ul>
+        <li>
+          <strong>Cloud Processing:</strong> Photos are securely transmitted to the Google Gemini API for multimodal AI analysis via encrypted HTTPS connections.
+        </li>
+        <li>
+          <strong>Temporary Processing:</strong> Google processes photos in real-time to generate your analysis report. Photos are not permanently stored on processing servers beyond what is necessary to complete the analysis request.
+        </li>
+        <li>
+          <strong>Local & Secure Storage:</strong> Photos and their associated analysis results are stored locally on your device (using IndexedDB) and/or in your secure Supabase account database so you can access your scan history.
+        </li>
+        <li>
+          <strong>No Third-Party Sharing:</strong> Your photos are never shared with third parties for advertising, marketing, or tracking purposes.
+        </li>
+      </ul>
+    </section>
+
+    <!-- 5. Local Data Storage -->
+    <section class="section">
+      <h2>5. Local Data Storage & Cloud Backup</h2>
+      <p>
+        HairScan AI primarily stores your data locally on your device using sandboxed application storage. If you are signed in, your data may also be synced to a secure Supabase cloud database for backup and cross-device access.
+      </p>
+    </section>
+
+    <!-- 6. Third-Party Services -->
+    <section class="section">
+      <h2>6. Third-Party Services</h2>
+      <p>HairScan AI integrates with the following trusted third-party services:</p>
+
+      <div class="service-card">
+        <h4>Google Gemini API</h4>
+        <p>Used for secure AI-powered multimodal analysis of hair and scalp photos.</p>
+      </div>
+
+      <div class="service-card">
+        <h4>Supabase</h4>
+        <p>Provides secure authentication and cloud database storage for syncing profile data and scan history.</p>
+      </div>
+    </section>
+
+    <!-- 7. Data Sharing -->
+    <section class="section">
+      <h2>7. Data Sharing</h2>
+      <p>
+        <strong>We do not sell, rent, or share your personal information</strong> with any third parties for advertising, marketing, or commercial monetization.
+      </p>
+    </section>
+
+    <!-- 8. Data Retention & Deletion -->
+    <section class="section">
+      <h2>8. Data Retention &amp; Deletion</h2>
+      <p>You have complete control over your personal data at all times:</p>
+      <ul>
+        <li><strong>Delete All Data:</strong> Use the "Delete All Data" option in Settings to permanently remove all your profiles, scans, photos, and results.</li>
+        <li><strong>Export Data:</strong> Use the "Export Scan History" option in Settings to download a copy of your scan data.</li>
+        <li><strong>Account &amp; Data Deletion Page:</strong> For detailed instructions or to submit an online deletion request, visit our <a href="/delete-account.html" style="color: var(--accent-purple); font-weight: 600; text-decoration: underline;">Account &amp; Data Deletion Policy Page</a>.</li>
+      </ul>
+    </section>
+
+    <!-- 9. Children's Privacy -->
+    <section class="section">
+      <h2>9. Children's Privacy</h2>
+      <p>
+        HairScan AI is not intended for use by children under the age of 13. We do not knowingly collect personal information from children under 13.
+      </p>
+    </section>
+
+    <!-- 10. Security -->
+    <section class="section">
+      <h2>10. Security</h2>
+      <p>
+        We implement industry-standard encryption protocols (HTTPS/TLS) for data transmission and Row-Level Security (RLS) for database access to ensure your information remains protected.
+      </p>
+    </section>
+
+    <!-- 11. Changes to This Policy -->
+    <section class="section">
+      <h2>11. Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy periodically. Any updates will be posted on this page with an updated "Effective Date".
+      </p>
+    </section>
+
+    <!-- 12. Contact Us -->
+    <section class="section">
+      <h2>12. Contact Us</h2>
+      <p>If you have any questions or requests regarding this Privacy Policy or your personal data, please contact us at:</p>
+      <div class="contact-card">
+        <p><strong>HairScan AI Support</strong></p>
+        <p>Email: <strong>support@hairscan.ai</strong></p>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>HairScan AI v1.2.19 &bull; Last Updated: December 5, 2026</p>
+    </footer>
+  </div>
+</body>
+</html>
