@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Account & Data Deletion - HairScan AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-color: #0f172a;
+      --card-bg: rgba(30, 41, 59, 0.7);
+      --card-border: rgba(255, 255, 255, 0.1);
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      --accent-red: #ef4444;
+      --accent-purple: #8b5cf6;
+      --accent-blue: #3b82f6;
+      --gradient-danger: linear-gradient(135deg, #ef4444 0%, #f97316 100%);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: var(--bg-color);
+      color: var(--text-main);
+      line-height: 1.6;
+      padding: 24px 16px 48px;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 32px;
+      padding: 32px 20px;
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 20px;
+      backdrop-filter: blur(12px);
+    }
+
+    .header-icon {
+      width: 56px;
+      height: 56px;
+      background: var(--gradient-danger);
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 16px;
+      box-shadow: 0 8px 20px rgba(239, 68, 68, 0.3);
+    }
+
+    .header-icon svg {
+      width: 28px;
+      height: 28px;
+      stroke: #ffffff;
+      fill: none;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    h1 {
+      font-size: 1.8rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+      background: linear-gradient(135deg, #ffffff 0%, #cbd5e1 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .subtitle {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    .section {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 20px;
+      backdrop-filter: blur(10px);
+    }
+
+    h2 {
+      font-size: 1.2rem;
+      font-weight: 600;
+      color: #ffffff;
+      margin-bottom: 12px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    p {
+      color: var(--text-muted);
+      margin-bottom: 12px;
+      font-size: 0.95rem;
+    }
+
+    ul {
+      list-style-type: disc;
+      padding-left: 24px;
+      margin-bottom: 16px;
+      color: var(--text-muted);
+    }
+
+    li {
+      margin-bottom: 8px;
+      font-size: 0.95rem;
+    }
+
+    li strong {
+      color: var(--text-main);
+    }
+
+    .method-card {
+      background: rgba(15, 23, 42, 0.6);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 12px;
+      padding: 20px;
+      margin: 16px 0;
+    }
+
+    .method-card h3 {
+      font-size: 1.05rem;
+      color: var(--accent-purple);
+      margin-bottom: 8px;
+    }
+
+    .btn-email {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: var(--gradient-danger);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 12px 24px;
+      border-radius: 10px;
+      margin-top: 12px;
+      box-shadow: 0 4px 14px rgba(239, 68, 68, 0.3);
+      transition: opacity 0.2s ease;
+    }
+
+    .btn-email:hover {
+      opacity: 0.9;
+    }
+
+    .footer {
+      text-align: center;
+      margin-top: 32px;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 16px 12px 32px;
+      }
+      .header {
+        padding: 24px 16px;
+      }
+      .section {
+        padding: 18px 16px;
+      }
+      h1 {
+        font-size: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="header-icon">
+        <svg viewBox="0 0 24 24">
+          <polyline points="3 6 5 6 21 6"></polyline>
+          <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path>
+          <line x1="10" y1="11" x2="10" y2="17"></line>
+          <line x1="14" y1="11" x2="14" y2="17"></line>
+        </svg>
+      </div>
+      <h1>Account & Data Deletion</h1>
+      <p class="subtitle">HairScan AI &bull; Google Play User Data Compliance</p>
+    </header>
+
+    <!-- 1. What Happens When You Delete -->
+    <section class="section">
+      <h2>1. Overview & Scope of Data Deletion</h2>
+      <p>
+        At <strong>HairScan AI</strong>, you have complete ownership and control over your personal information.
+        When you request account deletion, the following data will be permanently deleted from our systems:
+      </p>
+      <ul>
+        <li><strong>Account Info:</strong> Your registered email address, name, and user ID.</li>
+        <li><strong>Hair Profile:</strong> Your hair type, scalp texture, concerns, and goals.</li>
+        <li><strong>Scalp Scan Photos:</strong> All scalp images uploaded or captured for AI analysis.</li>
+        <li><strong>Scan History & Metrics:</strong> Scalp health scores, hair density assessments, and timeline comparisons.</li>
+        <li><strong>Saved Routines & Preferences:</strong> Personalized care plans and product ingredient checks.</li>
+      </ul>
+    </section>
+
+    <!-- 2. How to Request Deletion -->
+    <section class="section">
+      <h2>2. How to Request Deletion</h2>
+
+      <div class="method-card">
+        <h3>Option A: In-App Instant Deletion</h3>
+        <p>If you have the HairScan AI app installed on your device:</p>
+        <ol style="padding-left: 20px; color: var(--text-muted); font-size: 0.95rem; margin-top: 8px;">
+          <li>Open <strong>HairScan AI</strong>.</li>
+          <li>Go to <strong>Settings</strong> tab.</li>
+          <li>Scroll down to <strong>Account & Security</strong>.</li>
+          <li>Tap <strong>Delete All Data / Delete Account</strong> and confirm.</li>
+        </ol>
+      </div>
+
+      <div class="method-card">
+        <h3>Option B: Web / Email Deletion Request (Without App)</h3>
+        <p>
+          If you no longer have access to the app, you can submit a deletion request by emailing our support team from the email address associated with your HairScan AI account.
+        </p>
+        <a href="mailto:support@hairscan.ai?subject=Account%20Deletion%20Request%20-%20HairScan%20AI&body=Hello%20HairScan%20AI%20Support%2C%0A%0APlease%20permanently%20delete%20my%20account%20and%20all%20associated%20data.%0A%0ARegistered%20Email%3A%20" class="btn-email">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+            <polyline points="22,6 12,13 2,6"></polyline>
+          </svg>
+          Request Deletion via Email
+        </a>
+      </div>
+    </section>
+
+    <!-- 3. Data Retention & Timeline -->
+    <section class="section">
+      <h2>3. Processing Timeline & Data Retention</h2>
+      <p>
+        Once an account deletion request is initiated:
+      </p>
+      <ul>
+        <li>In-app deletion executes <strong>immediately</strong>, removing local and cloud data.</li>
+        <li>Email deletion requests are verified and processed within <strong>7 business days</strong>.</li>
+        <li>We do not retain backup copies of deleted user data after deletion is complete.</li>
+      </ul>
+    </section>
+
+    <!-- 4. Contact Us -->
+    <section class="section">
+      <h2>4. Support Contact</h2>
+      <p>If you have any questions regarding your data privacy or account deletion, please contact us:</p>
+      <p style="color: var(--text-main); font-weight: 500;">Email: support@hairscan.ai</p>
+    </section>
+
+    <footer class="footer">
+      <p>HairScan AI &bull; Last Updated: July 14, 2026</p>
+    </footer>
+  </div>
+</body>
+</html>
